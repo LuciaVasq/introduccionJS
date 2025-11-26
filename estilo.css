@@ -1,0 +1,103 @@
+:root{
+  --rosa-1: #fff0f6;
+  --rosa-2: #ffe6f0;
+  --rosa-3: #ffd1e8;
+  --accent:  #ff9ccf;
+  --text: #4a2a35;
+  --card-shadow: 0 8px 20px rgba(74,42,53,0.08);
+  --glass: rgba(255,255,255,0.6);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+html,body{
+    height:100%; 
+    margin:0; 
+    background: linear-gradient(180deg,var(--rosa-1),var(--rosa-2));
+    color:var(--text)
+}
+.wrap{
+  min-height:100vh; 
+  display:flex; 
+  align-items:center; 
+  justify-content:center; 
+  padding:32px;
+}
+
+.card{
+  width:100%; 
+  max-width:760px; 
+  background:linear-gradient(180deg,var(--glass), rgba(255,255,255,0.9)); 
+  border-radius:16px; padding:24px; 
+  box-shadow:var(--card-shadow);
+  backdrop-filter: blur(6px);
+}
+
+h1{
+    margin:0 0 8px; 
+    font-size:1.6rem; 
+    color:#6f2540
+}
+p.lead{
+    margin:0 0 18px; 
+    color:#6f2540cc
+}
+
+.fields{
+    display:grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap:12px; 
+    margin-bottom:16px
+}
+label{
+    display:block; 
+    font-size:0.9rem; 
+    margin-bottom:6px
+}
+input[type="number"]{
+    width:100%; 
+    padding:10px 12px; 
+    border-radius:10px; 
+    border:1px solid #ffd9ea; 
+    background:transparent; 
+    font-size:1rem
+}
+
+.actions{
+    display:flex; 
+    gap:12px; 
+    align-items:center
+}
+button{
+    background:linear-gradient(90deg,var(--accent), #ff7fb6); 
+    color:white; border:none; 
+    padding:10px 14px; 
+    border-radius:12px; 
+    cursor:pointer; 
+    font-weight:600
+}
+button.secondary{
+    background:transparent; 
+    color:var(--text); 
+    border:1px solid #ffd1e8}
+
+.result{margin-top:18px; 
+    display:grid; 
+    grid-template-columns:1fr 1fr; 
+    gap:10px}
+.result .box{background:linear-gradient(180deg,#fff,#fff0f7); 
+    border-radius:10px; 
+    padding:12px; 
+    border:1px solid #ffe6f2}
+.muted{
+    font-size:0.85rem; 
+    color:#6f2540aa
+}
+
+footer{
+    margin-top:18px; 
+    font-size:0.85rem; color:#6f2540aa
+}
+
+@media (max-width:640px){
+     .fields{grid-template-columns:1fr} .result{grid-template-columns:1fr}
+     }
